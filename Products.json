@@ -1,0 +1,4 @@
+[
+  { "name": "Smartphone", "price": 250, "category": "Electronics" },
+  { "name": "Laptop", "price": 800, "category": "Computers" }
+]

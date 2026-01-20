@@ -1,0 +1,176 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Pro Store | Global Marketplace</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<header>
+  <h1>Pro Store</h1>
+  <nav>
+    <a href="#">Home</a>
+    <a href="#categories">Categories</a>
+    <a href="#products">Products</a>
+    <a href="#about">About</a>
+    <a href="#contact">Contact</a>
+  </nav>
+</header>
+
+<section class="hero">
+  <h2>Alibaba-Style Global Marketplace</h2>
+  <p>Wholesale • Retail • Trusted Suppliers</p>
+</section>
+
+<div class="container">
+
+  <!-- Categories -->
+  <section id="categories" class="categories">
+    <h2>Categories</h2>
+    <div class="category-list">
+      <span>📱 Electronics</span>
+      <span>💻 Computers</span>
+      <span>🎧 Accessories</span>
+      <span>🏠 Home Appliances</span>
+    </div>
+  </section>
+
+  <!-- Products -->
+  <section id="products" class="products">
+
+    <div class="product">
+      <img src="images/phone.jpg">
+      <h3>Smartphone</h3>
+      <p>$250</p>
+      <button onclick="addToCart('Smartphone', 250)">Add to Cart</button>
+    </div>
+
+    <div class="product">
+      <img src="images/laptop.jpg">
+      <h3>Laptop</h3>
+      <p>$800</p>
+      <button onclick="addToCart('Laptop', 800)">Add to Cart</button>
+    </div>
+
+    <div class="product">
+      <img src="images/headphones.jpg">
+      <h3>Headphones</h3>
+      <p>$60</p>
+      <button onclick="addToCart('Headphones', 60)">Add to Cart</button>
+    </div>
+
+    <div class="product">
+      <img src="images/tv.jpg">
+      <h3>Smart TV</h3>
+      <p>$500</p>
+      <button onclick="addToCart('Smart TV', 500)">Add to Cart</button>
+    </div>
+
+  </section>
+
+  <!-- Cart -->
+  <div class="cart">
+    <h3>🛒 Cart</h3>
+    <ul id="cartItems"></ul>
+    <h4>Total: $<span id="total">0</span></h4>
+    <button class="buy-btn" onclick="buyNow()">Buy Now</button>
+  </div>
+
+  <!-- About -->
+  <div id="about" class="about">
+    <h2>About Us</h2>
+    <p>
+      Pro Store is a global e-commerce platform inspired by Alibaba,
+      connecting buyers and sellers with quality products and trusted services.
+    </p>
+  </div>
+
+  <!-- Contact -->
+  <div id="contact" class="contact">
+    <h2>Contact</h2>
+    <p>📞 Phone: <strong>0792701774</strong></p>
+  </div>
+
+</div>
+
+<footer>
+  © 2026 Pro Store. All rights reserved.
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Pro Store | Global Marketplace</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<header>
+  <h1>Pro Store</h1>
+  <input type="text" id="search" placeholder="Search products..." onkeyup="searchProducts()">
+  <nav>
+    <a onclick="showSection('shop')">Shop</a>
+    <a onclick="showSection('login')">Login</a>
+    <a onclick="showSection('admin')">Admin</a>
+  </nav>
+</header>
+
+<!-- LOGIN -->
+<section id="login" class="box hidden">
+  <h2>Login / Signup</h2>
+  <input type="text" placeholder="Username" id="username">
+  <input type="password" placeholder="Password">
+  <button onclick="login()">Login</button>
+</section>
+
+<!-- ADMIN -->
+<section id="admin" class="box hidden">
+  <h2>Admin Panel</h2>
+  <input id="pname" placeholder="Product name">
+  <input id="pprice" placeholder="Price">
+  <select id="pcategory">
+    <option>Electronics</option>
+    <option>Computers</option>
+    <option>Accessories</option>
+  </select>
+  <button onclick="addProduct()">Add Product</button>
+</section>
+
+<!-- SHOP -->
+<section id="shop">
+
+  <!-- Categories -->
+  <div class="categories">
+    <button onclick="filterCategory('all')">All</button>
+    <button onclick="filterCategory('Electronics')">Electronics</button>
+    <button onclick="filterCategory('Computers')">Computers</button>
+    <button onclick="filterCategory('Accessories')">Accessories</button>
+  </div>
+
+  <!-- Products -->
+  <div id="products" class="products"></div>
+
+  <!-- Cart -->
+  <div class="cart">
+    <h3>🛒 Cart</h3>
+    <ul id="cartItems"></ul>
+    <p>Total: $<span id="total">0</span></p>
+    <button onclick="buyNow()">Buy</button>
+  </div>
+
+</section>
+
+<footer>
+  © 2026 Pro Store | Contact: 0792701774
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
